@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://passiv-inkomst.github.io/PengaExpert/ranta-pa-ranta-sparande.html">
+  <title>Ränta på ränta: så växer månadssparandet med tiden – PengaExpert</title>
+  <meta name="description" content="Ränta på ränta förklarat med räkneexempel: varför tiden betyder mer än startbeloppet, hur månadssparande växer, och varför dyra skulder ska betalas av först. Guide från PengaExpert.">
+  <meta property="og:title" content="Ränta på ränta: så växer månadssparandet med tiden">
+  <meta property="og:description" content="Små belopp, lång tid: så arbetar ränta på ränta för ditt sparande — och mot dig på dyra skulder.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:url" content="https://passiv-inkomst.github.io/PengaExpert/ranta-pa-ranta-sparande.html">
+  <meta property="og:site_name" content="PengaExpert">
+<style>
+    :root {
+      --green: #16a34a;
+      --green-dark: #14532d;
+      --green-soft: #ecfdf5;
+      --blue: #2563eb;
+      --blue-dark: #1e40af;
+      --slate: #0f172a;
+      --text: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --line: #e2e8f0;
+      --warning: #f97316;
+      --danger: #dc2626;
+      --shadow: 0 18px 50px rgba(15, 23, 42, 0.09);
+      --radius: 24px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(22, 163, 74, 0.16), transparent 34rem),
+        radial-gradient(circle at top right, rgba(37, 99, 235, 0.12), transparent 32rem),
+        linear-gradient(135deg, #f8fafc 0%, #eef9f2 55%, #e8f5e8 100%);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+      width: auto;
+      height: auto;
+      padding: .8rem 1rem;
+      background: white;
+      border-radius: 12px;
+      z-index: 1000;
+      box-shadow: var(--shadow);
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 0 1.4rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      text-decoration: none;
+      font-weight: 900;
+      color: var(--slate);
+      letter-spacing: -0.03em;
+      font-size: 1.15rem;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--green), var(--blue));
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: 950;
+      box-shadow: 0 12px 28px rgba(22, 163, 74, 0.26);
+    }
+
+    .topnav {
+      display: flex;
+      gap: .8rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .topnav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 750;
+      font-size: .92rem;
+      padding: .55rem .85rem;
+      border-radius: 999px;
+      transition: .2s ease;
+    }
+
+    .topnav a:hover {
+      background: white;
+      color: var(--green-dark);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: 34px;
+      padding: clamp(3.6rem, 7vw, 6.8rem) clamp(1.4rem, 5vw, 4.5rem);
+      background:
+        linear-gradient(135deg, rgba(6, 30, 22, 0.9), rgba(15, 23, 42, 0.84)),
+        url('https://images.unsplash.com/photo-1516397281156-ca07cf9746fc?w=1600') center/cover no-repeat;
+      color: white;
+      box-shadow: 0 28px 70px rgba(15, 23, 42, 0.24);
+      margin-bottom: 2.4rem;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: -30% auto auto -12%;
+      width: 460px;
+      height: 460px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(34, 197, 94, 0.28), transparent 68%);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -8%;
+      bottom: -32%;
+      width: 560px;
+      height: 560px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.22), transparent 68%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: rgba(255,255,255,0.13);
+      border: 1px solid rgba(255,255,255,0.24);
+      padding: .58rem 1.05rem;
+      border-radius: 999px;
+      font-weight: 850;
+      letter-spacing: .02em;
+      backdrop-filter: blur(8px);
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-size: clamp(2.35rem, 6vw, 4.9rem);
+      line-height: 1.02;
+      letter-spacing: -0.065em;
+      color: #fff;
+      margin-bottom: 1.25rem;
+      max-width: 880px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.08rem, 2.2vw, 1.45rem);
+      color: rgba(255,255,255,0.91);
+      max-width: 820px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 2rem 0 1.2rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .6rem;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 1rem 1.45rem;
+      font-weight: 900;
+      transition: .22s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: white;
+      box-shadow: 0 16px 36px rgba(22, 163, 74, 0.38);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      background: #15803d;
+      box-shadow: 0 24px 48px rgba(22, 163, 74, 0.46);
+    }
+
+    .btn-secondary {
+      color: white;
+      border-color: rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-3px);
+      background: rgba(255,255,255,0.18);
+    }
+
+    .updated {
+      color: rgba(255,255,255,0.74);
+      font-size: .96rem;
+      margin-top: 1rem;
+    }
+
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin: 1.2rem 0 3rem;
+    }
+
+    .trust-card {
+      background: rgba(255,255,255,0.82);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      border-radius: 20px;
+      padding: 1.25rem;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.07);
+      backdrop-filter: blur(10px);
+    }
+
+    .trust-card strong {
+      display: block;
+      color: var(--slate);
+      font-size: 1.04rem;
+      margin-bottom: .25rem;
+    }
+
+    .trust-card span {
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    main {
+      display: block;
+    }
+
+    .section {
+      background: rgba(255,255,255,0.92);
+      border: 1px solid rgba(226, 232, 240, 0.92);
+      border-radius: var(--radius);
+      padding: clamp(1.65rem, 4.5vw, 3.8rem);
+      margin: 2rem 0;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .section-narrow {
+      max-width: 920px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section h2 {
+      color: var(--slate);
+      font-size: clamp(1.75rem, 4vw, 3rem);
+      letter-spacing: -0.045em;
+      line-height: 1.12;
+      margin-bottom: 1.15rem;
+    }
+
+    .section h2 span {
+      color: var(--green);
+    }
+
+    .lead {
+      font-size: 1.18rem;
+      color: #475569;
+      max-width: 850px;
+      margin-bottom: 1.45rem;
+    }
+
+    p {
+      font-size: 1.04rem;
+      margin-bottom: 1.05rem;
+    }
+
+    .toc {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: .85rem;
+      margin-top: 1.4rem;
+    }
+
+    .toc a {
+      text-decoration: none;
+      padding: .95rem 1rem;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      font-weight: 800;
+      color: var(--slate);
+      transition: .2s ease;
+    }
+
+    .toc a:hover {
+      transform: translateY(-2px);
+      border-color: #bbf7d0;
+      background: var(--green-soft);
+      color: var(--green-dark);
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, var(--green-soft), #fff);
+      border: 1px solid #bbf7d0;
+      border-left: 7px solid var(--green);
+      padding: 1.35rem;
+      border-radius: 18px;
+      margin: 1.5rem 0;
+    }
+
+    .warning-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-left: 7px solid var(--warning);
+      padding: 1.35rem;
+      border-radius: 18px;
+      margin: 1.5rem 0;
+    }
+
+    .doctor-section {
+      position: relative;
+      background:
+        radial-gradient(circle at top right, rgba(22, 163, 74, 0.14), transparent 26rem),
+        linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+      border: 2px solid #bbf7d0;
+    }
+
+    .doctor-badge {
+      display: inline-block;
+      color: var(--green-dark);
+      background: #bbf7d0;
+      border: 1px solid #86efac;
+      padding: .45rem .85rem;
+      border-radius: 999px;
+      font-weight: 950;
+      margin-bottom: 1rem;
+      font-size: .88rem;
+    }
+
+    .grid-2, .grid-3 {
+      display: grid;
+      gap: 1.15rem;
+      margin-top: 1.4rem;
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 1.45rem;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .card h3 {
+      color: var(--slate);
+      font-size: 1.24rem;
+      margin-bottom: .55rem;
+      letter-spacing: -0.02em;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .pill {
+      display: inline-flex;
+      width: fit-content;
+      background: #dbeafe;
+      color: var(--blue-dark);
+      padding: .4rem .75rem;
+      border-radius: 999px;
+      font-size: .82rem;
+      font-weight: 900;
+      margin-bottom: .9rem;
+    }
+
+    .pill.green {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .pill.orange {
+      background: #ffedd5;
+      color: #9a3412;
+    }
+
+    .pill.red {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .link-card a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin-top: 1rem;
+      padding: .95rem 1rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 900;
+      background: var(--green);
+      color: white;
+      transition: .2s ease;
+    }
+
+    .link-card a:hover {
+      transform: translateY(-2px);
+      background: #15803d;
+    }
+
+    .link-card a.blue {
+      background: var(--blue);
+    }
+
+    .link-card a.blue:hover {
+      background: var(--blue-dark);
+    }
+
+    .comparison {
+      overflow-x: auto;
+      margin-top: 1.4rem;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: white;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 700px;
+    }
+
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--slate);
+      color: white;
+      font-size: .95rem;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .cta-panel {
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      color: white;
+      border-radius: 28px;
+      padding: clamp(2rem, 5vw, 3.5rem);
+      text-align: center;
+      box-shadow: 0 24px 58px rgba(22, 163, 74, 0.28);
+      margin-top: 1.5rem;
+    }
+
+    .cta-panel h2 {
+      color: white;
+      margin-bottom: .75rem;
+    }
+
+    .cta-panel p {
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+      color: rgba(255,255,255,.9);
+    }
+
+    .cta-panel .btn {
+      background: white;
+      color: var(--green-dark);
+      margin-top: .7rem;
+      box-shadow: 0 14px 34px rgba(0,0,0,0.16);
+    }
+
+    .cta-panel .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .faq-item {
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .faq-item h3 {
+      color: var(--slate);
+      font-size: 1.18rem;
+      margin-bottom: .45rem;
+    }
+
+    footer {
+      margin: 2rem 0 1rem;
+      background: rgba(255,255,255,0.75);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 2rem;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--green-dark);
+      font-weight: 900;
+    }
+
+    .small {
+      font-size: .94rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      .trust-row, .grid-3, .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .topnav {
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .hero {
+        border-radius: 24px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .topnav a {
+        padding: .45rem .65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Hoppa till innehåll</a>
+  <div class="container">
+    <div class="topbar" aria-label="Toppmeny">
+      <a class="brand" href="https://passiv-inkomst.github.io/PengaExpert/" aria-label="PengaExpert startsida">
+        <span class="brand-icon">P</span>
+        <span>PengaExpert</span>
+      </a>
+      <nav class="topnav" aria-label="Sidnavigering">
+        <a href="index.html#ekonomisk-stress">Ekonomisk stress</a>
+        <a href="index.html#budgetdoktorn">BudgetDoktorn</a>
+        <a href="index.html#presentlotsen">Presentlotsen</a>
+        <a href="buffert-och-passiv-inkomst.html">Buffertguide</a>
+        <a href="fasta-kostnader-genomgang.html">Fasta kostnader</a>
+        <a href="samla-lan-eller-betala-av.html">Samla lån</a>
+        <a href="ranta-pa-ranta-sparande.html">Ränta på ränta</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+    </div>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <span class="eyebrow">Privatekonomi • sparande • ränta på ränta</span>
+        <h1>Ränta på ränta: varför tiden gör mer än beloppet</h1>
+        <p class="hero-subtitle">Ett litet månadssparande ser blygsamt ut i början. Med ränta på ränta är det tiden — inte startbeloppet — som gör det stora jobbet. Här är mekanismen, räkneexemplen och ordningen som gör att den arbetar för dig i stället för emot dig.</p>
+        <p class="updated">Senast uppdaterad: 22 december 2026</p>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section section-narrow">
+        <div class="highlight-box">
+          <strong>Annonsmärkning:</strong> Den här sidan innehåller länkar till BudgetDoktorn.com, som är min egen sajt. BudgetDoktorn innehåller i sin tur annonslänkar, vilket betyder att jag kan få ersättning om du tecknar något via länkarna där. Det kostar dig ingenting extra, och det påverkar inte hur jag beskriver alternativen här.
+        </div>
+        <p class="lead">Ränta på ränta brukar kallas världens åttonde underverk, men i vardagen är det mindre magi och mer matematik: avkastningen du får börjar själv ge avkastning. Det låter blygsamt de första åren. Det är först med tiden — och med regelbundna insättningar — som effekten blir svår att ignorera.</p>
+        <p>Här förklaras mekanismen, varför tiden oftast betyder mer än startbeloppet, och varför den arbetar emot dig på dyra skulder. Alla siffror är räkneexempel med hypotetisk avkastning — inte löften om vad något konto eller någon fond kommer att ge.</p>
+
+        <h2>Vad ränta på ränta faktiskt betyder</h2>
+        <p>Säg att du sätter in 10 000 kronor och får en hypotetisk avkastning på 3 procent om året. Första året växer beloppet med 300 kronor till 10 300 kronor. Andra året räknas de 3 procenten inte bara på dina ursprungliga 10 000 kronor, utan på hela 10 300 — räntan ger alltså ränta. Efter tio år skulle beloppet vara ungefär 13 439 kronor, jämfört med 13 000 kronor om räntan varje år bara räknats på startbeloppet.</p>
+        <p>Skillnaden är liten i början. Ränta på ränta är ingen genväg till snabba pengar, utan en långsam förstärkare: den belönar den som börjar tidigt och låter pengarna vara i fred. Skatt, avgifter och inflation äter dessutom en del av avkastningen i verkligheten.</p>
+
+        <h2>Månadssparande: små belopp, lång tid</h2>
+        <p>De flesta börjar inte med ett stort engångsbelopp, utan med en summa varje månad. Tabellen visar vad 500 kronor i månaden skulle kunna bli vid en hypotetisk årlig avkastning på 5 procent, beräknad månadsvis och utan hänsyn till skatt och avgifter. Fem procent är varken en prognos eller en garanti — verklig avkastning varierar från år till år och kan bli negativ.</p>
+        <table>
+          <thead>
+            <tr><th>Spartid</th><th>Insatt totalt</th><th>Hypotetiskt värde vid 5 %</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10 år</td><td>60 000 kr</td><td>cirka 77 600 kr</td></tr>
+            <tr><td>20 år</td><td>120 000 kr</td><td>cirka 205 500 kr</td></tr>
+            <tr><td>30 år</td><td>180 000 kr</td><td>cirka 416 100 kr</td></tr>
+          </tbody>
+        </table>
+        <p>Mönstret är tydligt: de första tio åren kommer merparten av värdet från dina egna insättningar. Först senare tar ränta på ränta över som den stora motorn. Därför slår det oftast att börja litet nu än att vänta tills du ”har råd” med ett stort belopp — åren du väntar kan du inte köpa tillbaka.</p>
+
+        <h2>Samma kraft arbetar mot dig på skulder</h2>
+        <p>Ränta på ränta är neutral: den bygger upp sparande och skuld med samma mekanik. På ett kreditkort där du bara betalar minimibeloppet växer skulden åt fel håll, ofta med betydligt högre ränta än ett sparkonto ger. Att betala av en dyr skuld är därför i praktiken en garanterad ”avkastning” motsvarande lånets ränta.</p>
+        <p>Töm ändå inte allt sparande för att amortera: en mindre buffert först gör att nästa oväntade räkning inte tvingar dig till ny kredit. Därefter är det oftast klokare att rikta överskottet mot den dyraste skulden än att jaga sparränta. Har du flera krediter, räkna på om det lönar sig att <a href="samla-lan-eller-betala-av.html">samla lånen eller betala av ett i taget</a> — totalkostnaden avgör, inte månadskostnaden ensam.</p>
+
+        <h2>Ordningen: buffert och budget före avkastningsjakt</h2>
+        <p>Pengar som kan behövas snart — till tandläkaren, bilen eller en månad med lägre inkomst — hör hemma på ett lättillgängligt konto, inte i något som kan falla i värde precis när du behöver dem. Hur du bygger den tryggheten i etapper går jag igenom i <a href="buffert-och-passiv-inkomst.html">buffertguiden</a>.</p>
+        <p>Sparbeloppet kommer från budgeten. Vet du inte vad som blir över blir sparandet det som råkar finnas kvar — ofta noll. Börja därför med att <a href="https://budgetdoktorn.com/skapa-budget/" target="_blank" rel="noopener">skapa en budget som håller i vardagen</a>. En enda <a href="fasta-kostnader-genomgang.html">genomgång av fasta kostnader</a> frigör ofta ett belopp som sedan kan sparas automatiskt varje månad.</p>
+
+        <h2>Så sätter du igång utan att krångla till det</h2>
+        <ul>
+          <li><strong>Automatisera:</strong> lägg en stående överföring dagen efter lönen, så sparandet sker innan vardagen hinner äta upp pengarna.</li>
+          <li><strong>Börja hållbart:</strong> ett belopp som överlever en vanlig dyr månad slår ett ambitiöst belopp som du måste ta tillbaka.</li>
+          <li><strong>Höj i takt med livet:</strong> låt en del av löneökningar och sänkta fasta kostnader gå rakt in i sparandet.</li>
+          <li><strong>Jämför villkor, inte bara ränta:</strong> uttagsvillkor, bindningstid och insättningsgaranti spelar roll när du ska <a href="https://budgetdoktorn.com/budget-kontroll/hitta-basta-sparrantan-2026/" target="_blank" rel="noopener">jämföra sparränta och kontovillkor</a>.</li>
+          <li><strong>Tänk långsiktigt med risk:</strong> pengar som ska ligga i många år kan placeras annorlunda än bufferten, men värdet kan både stiga och falla. Stegen från första hundralappen till långsiktigt sparande finns i guiden om att <a href="https://budgetdoktorn.com/borja-spara/" target="_blank" rel="noopener">börja spara steg för steg</a> på BudgetDoktorn.</li>
+        </ul>
+        <p>Undvik de vanligaste misstagen: låna inte för att investera, lägg inte allt i en enda trend, och ändra inte planen vid varje börsoro.</p>
+
+        <h2>Sammanfattning: tiden är din största insättning</h2>
+        <p>Bygg bufferten först, betala av dyra skulder, automatisera ett hållbart månadssparande och höj det när ekonomin tillåter. Ingen snabb väg — men en som fungerar för vanliga inkomster. Fler guider hittar du på <a href="https://budgetdoktorn.com/" target="_blank" rel="noopener">BudgetDoktorn.com</a>.</p>
+        <p><a href="index.html">← Tillbaka till PengaExpert startsida</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>© 2026 PengaExpert – personlig samlingssida om sömn, stress och privatekonomi</strong></p>
+      <p class="small">Informationen på denna sida bygger på personliga erfarenheter och allmänna resonemang. Den ska inte ses som medicinsk, juridisk eller personlig ekonomisk rådgivning.</p>
+      <p class="small">Besök <a href="https://budgetdoktorn.com/" target="_blank" rel="noopener">BudgetDoktorn.com</a> för fler guider om budget, sparande, lån, försäkringar, elavtal och smartare vardagsbeslut.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
